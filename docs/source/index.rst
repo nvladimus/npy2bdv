@@ -34,6 +34,9 @@ illuminations, tiles and angles, fast writing during acquisition, and datasets l
 
 Open ``first_dataset.xml`` in Fiji with *Plugins › BigDataViewer › Open XML/HDF5*.
 
+Source code: `GitHub <https://github.com/nvladimus/npy2bdv>`_ ·
+Package: `PyPI <https://pypi.org/project/npy2bdv/>`_
+
 ----
 
 .. grid:: 2
@@ -121,3 +124,10 @@ Open ``first_dataset.xml`` in Fiji with *Plugins › BigDataViewer › Open XML/
    api/index
    changelog
    contributing
+
+.. toctree::
+   :hidden:
+   :caption: Project links
+
+   GitHub <https://github.com/nvladimus/npy2bdv>
+   PyPI <https://pypi.org/project/npy2bdv/>
